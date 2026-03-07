@@ -3,16 +3,103 @@
   "WorkspaceRootPath": "C:\\Users\\nikpe\\Desktop\\LR 3\\pacman\\",
   "Documents": [
     {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\nikpe\\Desktop\\LR 3\\pacman\\CMakeLists.txt||{8B382828-6202-11D1-8870-0000F87579D2}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:CMakeLists.txt||{8B382828-6202-11D1-8870-0000F87579D2}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\nikpe\\Desktop\\LR 3\\pacman\\source\\core\\MyFont.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:source\\core\\MyFont.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\nikpe\\Desktop\\LR 3\\pacman\\source\\core\\IWindowKeeper.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:source\\core\\IWindowKeeper.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\nikpe\\Desktop\\LR 3\\pacman\\include\\ui\\Button.hpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:include\\ui\\Button.hpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\nikpe\\Desktop\\LR 3\\pacman\\source\\ui\\Button.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:source\\ui\\Button.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Program Files\\Microsoft Visual Studio\\2022\\Community\\VC\\Tools\\MSVC\\14.44.35207\\include\\xmemory||{3B902123-F8A7-4915-9F01-361F908088D0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\nikpe\\Desktop\\LR 3\\pacman\\source\\ui\\Menu.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:source\\ui\\Menu.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\nikpe\\Desktop\\LR 3\\pacman\\include\\ui\\Menu.hpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:include\\ui\\Menu.hpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\nikpe\\Desktop\\LR 3\\pacman\\include\\command\\ExitCommand.hpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:include\\command\\ExitCommand.hpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\nikpe\\Desktop\\LR 3\\pacman\\source\\command\\ExitCommand.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:source\\command\\ExitCommand.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\nikpe\\Desktop\\LR 3\\pacman\\source\\states\\SelectState.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:source\\states\\SelectState.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\nikpe\\Desktop\\LR 3\\pacman\\include\\core\\MyFont.hpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:include\\core\\MyFont.hpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\nikpe\\Desktop\\LR 3\\pacman\\source\\main.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:source\\main.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\nikpe\\Desktop\\LR 3\\pacman\\source\\states\\GameState.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:source\\states\\GameState.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\nikpe\\Desktop\\LR 3\\pacman\\source\\states\\ExitState.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:source\\states\\ExitState.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\nikpe\\Desktop\\LR 3\\pacman\\source\\core\\Application.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:source\\core\\Application.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\nikpe\\Desktop\\LR 3\\pacman\\include\\command\\ISelectCommand.hpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:include\\command\\ISelectCommand.hpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\nikpe\\Desktop\\LR 3\\pacman\\include\\ui\\IDrawable.hpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:include\\ui\\IDrawable.hpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\nikpe\\Desktop\\LR 3\\pacman\\include\\states\\SelectState.hpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:include\\states\\SelectState.hpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\nikpe\\Desktop\\LR 3\\pacman\\include\\states\\GameState.hpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:include\\states\\GameState.hpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\nikpe\\Desktop\\LR 3\\pacman\\include\\states\\ExitState.hpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:include\\states\\ExitState.hpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\nikpe\\Desktop\\LR 3\\pacman\\include\\core\\IWindowKeeper.hpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:include\\core\\IWindowKeeper.hpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
       "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\nikpe\\Desktop\\LR 3\\pacman\\include\\core\\Application.hpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
       "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:include\\core\\Application.hpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\nikpe\\Desktop\\LR 3\\pacman\\include\\core\\IState.hpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
-      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:include\\core\\IState.hpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
-    },
-    {
       "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\nikpe\\Desktop\\LR 3\\pacman\\include\\core\\IStateManager.hpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
       "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:include\\core\\IStateManager.hpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\nikpe\\Desktop\\LR 3\\pacman\\include\\core\\IState.hpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:include\\core\\IState.hpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
     },
     {
       "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|\u0421\u0442\u0440\u0430\u043D\u0438\u0446\u044B \u043E\u0431\u0437\u043E\u0440\u0430 CMake||{B1CAA5B0-FEB1-4350-8AB9-F895876842F2}"
@@ -25,7 +112,7 @@
       "DocumentGroups": [
         {
           "DockedWidth": 200,
-          "SelectedChildIndex": 2,
+          "SelectedChildIndex": 7,
           "Children": [
             {
               "$type": "Bookmark",
@@ -37,56 +124,338 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 0,
-              "Title": "Application.hpp",
-              "DocumentMoniker": "C:\\Users\\nikpe\\Desktop\\LR 3\\pacman\\include\\core\\Application.hpp",
-              "RelativeDocumentMoniker": "include\\core\\Application.hpp",
-              "ToolTip": "C:\\Users\\nikpe\\Desktop\\LR 3\\pacman\\include\\core\\Application.hpp",
-              "RelativeToolTip": "include\\core\\Application.hpp",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAABEAAAACAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000680|",
-              "WhenOpened": "2026-02-11T16:46:59.901Z",
+              "DocumentIndex": 5,
+              "Title": "xmemory",
+              "DocumentMoniker": "C:\\Program Files\\Microsoft Visual Studio\\2022\\Community\\VC\\Tools\\MSVC\\14.44.35207\\include\\xmemory",
+              "RelativeDocumentMoniker": "..\\..\\..\\..\\..\\Program Files\\Microsoft Visual Studio\\2022\\Community\\VC\\Tools\\MSVC\\14.44.35207\\include\\xmemory",
+              "ToolTip": "C:\\Program Files\\Microsoft Visual Studio\\2022\\Community\\VC\\Tools\\MSVC\\14.44.35207\\include\\xmemory",
+              "RelativeToolTip": "..\\..\\..\\..\\..\\Program Files\\Microsoft Visual Studio\\2022\\Community\\VC\\Tools\\MSVC\\14.44.35207\\include\\xmemory",
+              "ViewState": "AgIAAM8CAAAAAAAAAAAhwNsCAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001001|",
+              "WhenOpened": "2026-03-07T09:39:12.445Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 2,
-              "Title": "IStateManager.hpp",
-              "DocumentMoniker": "C:\\Users\\nikpe\\Desktop\\LR 3\\pacman\\include\\core\\IStateManager.hpp",
-              "RelativeDocumentMoniker": "include\\core\\IStateManager.hpp",
-              "ToolTip": "C:\\Users\\nikpe\\Desktop\\LR 3\\pacman\\include\\core\\IStateManager.hpp",
-              "RelativeToolTip": "include\\core\\IStateManager.hpp",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAAkAAAAAAAAAA==",
+              "DocumentIndex": 9,
+              "Title": "ExitCommand.cpp",
+              "DocumentMoniker": "C:\\Users\\nikpe\\Desktop\\LR 3\\pacman\\source\\command\\ExitCommand.cpp",
+              "RelativeDocumentMoniker": "source\\command\\ExitCommand.cpp",
+              "ToolTip": "C:\\Users\\nikpe\\Desktop\\LR 3\\pacman\\source\\command\\ExitCommand.cpp",
+              "RelativeToolTip": "source\\command\\ExitCommand.cpp",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2026-03-07T09:31:44.105Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "ExitCommand.hpp",
+              "DocumentMoniker": "C:\\Users\\nikpe\\Desktop\\LR 3\\pacman\\include\\command\\ExitCommand.hpp",
+              "RelativeDocumentMoniker": "include\\command\\ExitCommand.hpp",
+              "ToolTip": "C:\\Users\\nikpe\\Desktop\\LR 3\\pacman\\include\\command\\ExitCommand.hpp",
+              "RelativeToolTip": "include\\command\\ExitCommand.hpp",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000680|",
-              "WhenOpened": "2026-02-11T16:44:37.175Z",
+              "WhenOpened": "2026-03-07T09:31:30.389Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
               "DocumentIndex": 1,
+              "Title": "MyFont.cpp",
+              "DocumentMoniker": "C:\\Users\\nikpe\\Desktop\\LR 3\\pacman\\source\\core\\MyFont.cpp",
+              "RelativeDocumentMoniker": "source\\core\\MyFont.cpp",
+              "ToolTip": "C:\\Users\\nikpe\\Desktop\\LR 3\\pacman\\source\\core\\MyFont.cpp",
+              "RelativeToolTip": "source\\core\\MyFont.cpp",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2026-03-07T09:15:35.809Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "MyFont.hpp",
+              "DocumentMoniker": "C:\\Users\\nikpe\\Desktop\\LR 3\\pacman\\include\\core\\MyFont.hpp",
+              "RelativeDocumentMoniker": "include\\core\\MyFont.hpp",
+              "ToolTip": "C:\\Users\\nikpe\\Desktop\\LR 3\\pacman\\include\\core\\MyFont.hpp",
+              "RelativeToolTip": "include\\core\\MyFont.hpp",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAuAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000680|",
+              "WhenOpened": "2026-03-07T08:58:56.113Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "CMakeLists.txt",
+              "DocumentMoniker": "C:\\Users\\nikpe\\Desktop\\LR 3\\pacman\\CMakeLists.txt",
+              "RelativeDocumentMoniker": "CMakeLists.txt",
+              "ToolTip": "C:\\Users\\nikpe\\Desktop\\LR 3\\pacman\\CMakeLists.txt",
+              "RelativeToolTip": "CMakeLists.txt",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABkAAAAoAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003109|",
+              "WhenOpened": "2026-03-07T08:54:45.54Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "main.cpp",
+              "DocumentMoniker": "C:\\Users\\nikpe\\Desktop\\LR 3\\pacman\\source\\main.cpp",
+              "RelativeDocumentMoniker": "source\\main.cpp",
+              "ToolTip": "C:\\Users\\nikpe\\Desktop\\LR 3\\pacman\\source\\main.cpp",
+              "RelativeToolTip": "source\\main.cpp",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2026-03-07T08:54:30.917Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "ExitState.cpp",
+              "DocumentMoniker": "C:\\Users\\nikpe\\Desktop\\LR 3\\pacman\\source\\states\\ExitState.cpp",
+              "RelativeDocumentMoniker": "source\\states\\ExitState.cpp",
+              "ToolTip": "C:\\Users\\nikpe\\Desktop\\LR 3\\pacman\\source\\states\\ExitState.cpp",
+              "RelativeToolTip": "source\\states\\ExitState.cpp",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2026-03-07T08:51:41.147Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "IWindowKeeper.cpp",
+              "DocumentMoniker": "C:\\Users\\nikpe\\Desktop\\LR 3\\pacman\\source\\core\\IWindowKeeper.cpp",
+              "RelativeDocumentMoniker": "source\\core\\IWindowKeeper.cpp",
+              "ToolTip": "C:\\Users\\nikpe\\Desktop\\LR 3\\pacman\\source\\core\\IWindowKeeper.cpp",
+              "RelativeToolTip": "source\\core\\IWindowKeeper.cpp",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2026-03-07T08:51:25.774Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "Application.cpp",
+              "DocumentMoniker": "C:\\Users\\nikpe\\Desktop\\LR 3\\pacman\\source\\core\\Application.cpp",
+              "RelativeDocumentMoniker": "source\\core\\Application.cpp",
+              "ToolTip": "C:\\Users\\nikpe\\Desktop\\LR 3\\pacman\\source\\core\\Application.cpp",
+              "RelativeToolTip": "source\\core\\Application.cpp",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABoAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2026-03-07T08:51:06.607Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "GameState.hpp",
+              "DocumentMoniker": "C:\\Users\\nikpe\\Desktop\\LR 3\\pacman\\include\\states\\GameState.hpp",
+              "RelativeDocumentMoniker": "include\\states\\GameState.hpp",
+              "ToolTip": "C:\\Users\\nikpe\\Desktop\\LR 3\\pacman\\include\\states\\GameState.hpp",
+              "RelativeToolTip": "include\\states\\GameState.hpp",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000680|",
+              "WhenOpened": "2026-03-07T08:47:43.751Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "IWindowKeeper.hpp",
+              "DocumentMoniker": "C:\\Users\\nikpe\\Desktop\\LR 3\\pacman\\include\\core\\IWindowKeeper.hpp",
+              "RelativeDocumentMoniker": "include\\core\\IWindowKeeper.hpp",
+              "ToolTip": "C:\\Users\\nikpe\\Desktop\\LR 3\\pacman\\include\\core\\IWindowKeeper.hpp",
+              "RelativeToolTip": "include\\core\\IWindowKeeper.hpp",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000680|",
+              "WhenOpened": "2026-03-07T08:46:34.709Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 22,
+              "Title": "Application.hpp",
+              "DocumentMoniker": "C:\\Users\\nikpe\\Desktop\\LR 3\\pacman\\include\\core\\Application.hpp",
+              "RelativeDocumentMoniker": "include\\core\\Application.hpp",
+              "ToolTip": "C:\\Users\\nikpe\\Desktop\\LR 3\\pacman\\include\\core\\Application.hpp",
+              "RelativeToolTip": "include\\core\\Application.hpp",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABIAAAACAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000680|",
+              "WhenOpened": "2026-03-07T08:46:23.155Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 23,
+              "Title": "IStateManager.hpp",
+              "DocumentMoniker": "C:\\Users\\nikpe\\Desktop\\LR 3\\pacman\\include\\core\\IStateManager.hpp",
+              "RelativeDocumentMoniker": "include\\core\\IStateManager.hpp",
+              "ToolTip": "C:\\Users\\nikpe\\Desktop\\LR 3\\pacman\\include\\core\\IStateManager.hpp",
+              "RelativeToolTip": "include\\core\\IStateManager.hpp",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000680|",
+              "WhenOpened": "2026-03-07T08:45:58.608Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 24,
               "Title": "IState.hpp",
               "DocumentMoniker": "C:\\Users\\nikpe\\Desktop\\LR 3\\pacman\\include\\core\\IState.hpp",
               "RelativeDocumentMoniker": "include\\core\\IState.hpp",
               "ToolTip": "C:\\Users\\nikpe\\Desktop\\LR 3\\pacman\\include\\core\\IState.hpp",
               "RelativeToolTip": "include\\core\\IState.hpp",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAACAAAAAAAAAA==",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000680|",
-              "WhenOpened": "2026-02-11T16:16:11.466Z",
+              "WhenOpened": "2026-03-07T08:45:27.384Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "GameState.cpp",
+              "DocumentMoniker": "C:\\Users\\nikpe\\Desktop\\LR 3\\pacman\\source\\states\\GameState.cpp",
+              "RelativeDocumentMoniker": "source\\states\\GameState.cpp",
+              "ToolTip": "C:\\Users\\nikpe\\Desktop\\LR 3\\pacman\\source\\states\\GameState.cpp",
+              "RelativeToolTip": "source\\states\\GameState.cpp",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2026-03-06T20:33:48.512Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "Menu.cpp",
+              "DocumentMoniker": "C:\\Users\\nikpe\\Desktop\\LR 3\\pacman\\source\\ui\\Menu.cpp",
+              "RelativeDocumentMoniker": "source\\ui\\Menu.cpp",
+              "ToolTip": "C:\\Users\\nikpe\\Desktop\\LR 3\\pacman\\source\\ui\\Menu.cpp",
+              "RelativeToolTip": "source\\ui\\Menu.cpp",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAADwAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2026-03-06T20:05:07.687Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "ISelectCommand.hpp",
+              "DocumentMoniker": "C:\\Users\\nikpe\\Desktop\\LR 3\\pacman\\include\\command\\ISelectCommand.hpp",
+              "RelativeDocumentMoniker": "include\\command\\ISelectCommand.hpp",
+              "ToolTip": "C:\\Users\\nikpe\\Desktop\\LR 3\\pacman\\include\\command\\ISelectCommand.hpp",
+              "RelativeToolTip": "include\\command\\ISelectCommand.hpp",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000680|",
+              "WhenOpened": "2026-03-06T20:02:10.931Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Button.cpp",
+              "DocumentMoniker": "C:\\Users\\nikpe\\Desktop\\LR 3\\pacman\\source\\ui\\Button.cpp",
+              "RelativeDocumentMoniker": "source\\ui\\Button.cpp",
+              "ToolTip": "C:\\Users\\nikpe\\Desktop\\LR 3\\pacman\\source\\ui\\Button.cpp",
+              "RelativeToolTip": "source\\ui\\Button.cpp",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAhwBIAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2026-03-06T20:01:29.195Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "SelectState.hpp",
+              "DocumentMoniker": "C:\\Users\\nikpe\\Desktop\\LR 3\\pacman\\include\\states\\SelectState.hpp",
+              "RelativeDocumentMoniker": "include\\states\\SelectState.hpp",
+              "ToolTip": "C:\\Users\\nikpe\\Desktop\\LR 3\\pacman\\include\\states\\SelectState.hpp",
+              "RelativeToolTip": "include\\states\\SelectState.hpp",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000680|",
+              "WhenOpened": "2026-03-06T19:34:08.904Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "SelectState.cpp",
+              "DocumentMoniker": "C:\\Users\\nikpe\\Desktop\\LR 3\\pacman\\source\\states\\SelectState.cpp",
+              "RelativeDocumentMoniker": "source\\states\\SelectState.cpp",
+              "ToolTip": "C:\\Users\\nikpe\\Desktop\\LR 3\\pacman\\source\\states\\SelectState.cpp",
+              "RelativeToolTip": "source\\states\\SelectState.cpp",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAARAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2026-03-06T19:34:03.533Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "ExitState.hpp",
+              "DocumentMoniker": "C:\\Users\\nikpe\\Desktop\\LR 3\\pacman\\include\\states\\ExitState.hpp",
+              "RelativeDocumentMoniker": "include\\states\\ExitState.hpp",
+              "ToolTip": "C:\\Users\\nikpe\\Desktop\\LR 3\\pacman\\include\\states\\ExitState.hpp",
+              "RelativeToolTip": "include\\states\\ExitState.hpp",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000680|",
+              "WhenOpened": "2026-03-06T19:20:13.889Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "Menu.hpp",
+              "DocumentMoniker": "C:\\Users\\nikpe\\Desktop\\LR 3\\pacman\\include\\ui\\Menu.hpp",
+              "RelativeDocumentMoniker": "include\\ui\\Menu.hpp",
+              "ToolTip": "C:\\Users\\nikpe\\Desktop\\LR 3\\pacman\\include\\ui\\Menu.hpp",
+              "RelativeToolTip": "include\\ui\\Menu.hpp",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAkAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000680|",
+              "WhenOpened": "2026-03-06T19:16:14.075Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
               "DocumentIndex": 3,
+              "Title": "Button.hpp",
+              "DocumentMoniker": "C:\\Users\\nikpe\\Desktop\\LR 3\\pacman\\include\\ui\\Button.hpp",
+              "RelativeDocumentMoniker": "include\\ui\\Button.hpp",
+              "ToolTip": "C:\\Users\\nikpe\\Desktop\\LR 3\\pacman\\include\\ui\\Button.hpp",
+              "RelativeToolTip": "include\\ui\\Button.hpp",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACMAAAAPAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000680|",
+              "WhenOpened": "2026-03-06T19:16:05.34Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "IDrawable.hpp",
+              "DocumentMoniker": "C:\\Users\\nikpe\\Desktop\\LR 3\\pacman\\include\\ui\\IDrawable.hpp",
+              "RelativeDocumentMoniker": "include\\ui\\IDrawable.hpp",
+              "ToolTip": "C:\\Users\\nikpe\\Desktop\\LR 3\\pacman\\include\\ui\\IDrawable.hpp",
+              "RelativeToolTip": "include\\ui\\IDrawable.hpp",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000680|",
+              "WhenOpened": "2026-03-06T19:15:26.72Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 25,
               "Title": "\u0421\u0442\u0440\u0430\u043D\u0438\u0446\u044B \u043E\u0431\u0437\u043E\u0440\u0430 CMake",
               "DocumentMoniker": "\u0421\u0442\u0440\u0430\u043D\u0438\u0446\u044B \u043E\u0431\u0437\u043E\u0440\u0430 CMake",
               "ToolTip": "\u0421\u0442\u0440\u0430\u043D\u0438\u0446\u044B \u043E\u0431\u0437\u043E\u0440\u0430 CMake",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001001|",
               "WhenOpened": "2026-02-11T16:15:58.52Z",
               "EditorCaption": ""
-            },
-            {
-              "$type": "Bookmark",
-              "Name": "ST:0:0:{cce594b6-0c39-4442-ba28-10c64ac7e89f}"
             }
           ]
         }

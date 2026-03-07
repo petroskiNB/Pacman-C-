@@ -8,9 +8,15 @@
   "ExpandedNodes": [
     "",
     "\\include",
+    "\\include\\assets",
     "\\include\\core",
-    "\\out"
+    "\\include\\ui",
+    "\\source",
+    "\\source\\command",
+    "\\source\\core",
+    "\\source\\states",
+    "\\source\\ui"
   ],
-  "SelectedNode": "\\include\\core\\IStateManager.hpp",
+  "SelectedNode": "\\CMakeLists.txt",
   "PreviewInSolutionExplorer": false
 }
