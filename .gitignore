@@ -3,3 +3,7 @@
 out/
 build/
 .DS_Store
+x64-Debug/
+x64-Release/
+cmake-build-*/
+out/build/x64-Debug/
