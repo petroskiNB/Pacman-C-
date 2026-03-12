@@ -26,7 +26,6 @@ void SelectState::event_handling() {
             m_window.close();
         }
         else if (auto* mouse_moved = event->getIf<sf::Event::MouseMoved>()) {
-            // В SFML 3.0 position это sf::Vector2i
             sf::Vector2f world_pos = m_window.mapPixelToCoords(
                 sf::Vector2i{ mouse_moved->position.x, mouse_moved->position.y }
             );
@@ -48,7 +47,7 @@ void SelectState::update() {
 }
 
 void SelectState::render() {
-    m_window.clear(sf::Color(230, 230, 230)); // светло-серый
+    m_window.clear(sf::Color(230, 230, 230));
     m_menu.draw_into(m_window);
     m_window.display();
 }

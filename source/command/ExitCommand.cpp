@@ -2,8 +2,9 @@
 #include "states/ExitState.hpp"
 #include <memory>
 
-ExitCommand::ExitCommand(IStateManager& manager)
-    : m_state_manager(manager) {
+ExitCommand::ExitCommand(IStateManager& state_manager)
+    : ChangeStateCommand(state_manager)
+{
 }
 
 void ExitCommand::execute() {

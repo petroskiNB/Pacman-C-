@@ -4,82 +4,56 @@
 #include "command/ExitCommand.hpp"
 #include <memory>
 
-// Временная команда для GameState (пока без GameState)
-class SimpleGameCommand : public ISelectCommand {
+// Простая команда-заглушка для игровых кнопок
+class DummyGameCommand : public ISelectCommand {
 public:
-    SimpleGameCommand(IStateManager& manager, const std::string& /*title*/)
-        : m_manager(manager) {
-    }
-
+    DummyGameCommand(IStateManager& /*manager*/, const std::string& /*title*/) {}
     void execute() override {
         // Пока ничего не делает
     }
-
-private:
-    IStateManager& m_manager;
 };
 
 Menu::Menu(IStateManager& state_manager) {
-    // Создаем команды
-    auto game_easy = std::make_unique<SimpleGameCommand>(state_manager, "Easy");
-    auto game_medium = std::make_unique<SimpleGameCommand>(state_manager, "Medium");
-    auto game_hard = std::make_unique<SimpleGameCommand>(state_manager, "Hard");
-    auto exit = std::make_unique<ExitCommand>(state_manager);
-
-    // Сохраняем сырые указатели
-    ISelectCommand* cmd_easy = game_easy.get();
-    ISelectCommand* cmd_medium = game_medium.get();
-    ISelectCommand* cmd_hard = game_hard.get();
-    ISelectCommand* cmd_exit = exit.get();
-
-    // Сохраняем команды
-    m_commands.push_back(std::move(game_easy));
-    m_commands.push_back(std::move(game_medium));
-    m_commands.push_back(std::move(game_hard));
-    m_commands.push_back(std::move(exit));
-
     float y_pos = 100;
 
-    // Создаем кнопки через emplace_back и сразу настраиваем
-    m_buttons.emplace_back();
-    m_buttons.back().set(
-        sf::Vector2f{ 75, y_pos },
-        sf::Vector2f{ 250, 100 },
-        "Easy",
-        40,
-        cmd_easy
-    );
+    // Создаем команду для выхода (реальная)
+    auto exit = std::make_unique<ExitCommand>(state_manager);
+    ISelectCommand* cmd_exit = exit.get();
+    m_commands.push_back(std::move(exit));
 
-    m_buttons.emplace_back();
-    m_buttons.back().set(
-        sf::Vector2f{ 75, y_pos + 120 },
-        sf::Vector2f{ 250, 100 },
-        "Medium",
-        40,
-        cmd_medium
-    );
+    // Создаем заглушки для игровых кнопок
+    auto easy = std::make_unique<DummyGameCommand>(state_manager, "Easy");
+    auto medium = std::make_unique<DummyGameCommand>(state_manager, "Medium");
+    auto hard = std::make_unique<DummyGameCommand>(state_manager, "Hard");
 
-    m_buttons.emplace_back();
-    m_buttons.back().set(
-        sf::Vector2f{ 75, y_pos + 240 },
-        sf::Vector2f{ 250, 100 },
-        "Hard",
-        40,
-        cmd_hard
-    );
+    ISelectCommand* cmd_easy = easy.get();
+    ISelectCommand* cmd_medium = medium.get();
+    ISelectCommand* cmd_hard = hard.get();
 
-    m_buttons.emplace_back();
-    m_buttons.back().set(
-        sf::Vector2f{ 75, y_pos + 360 },
-        sf::Vector2f{ 250, 100 },
-        "Exit",
-        40,
-        cmd_exit
-    );
+    m_commands.push_back(std::move(easy));
+    m_commands.push_back(std::move(medium));
+    m_commands.push_back(std::move(hard));
+
+    // Создаем кнопки
+    Button btn1;
+    btn1.set(sf::Vector2f{ 75, y_pos }, sf::Vector2f{ 250, 100 }, "Easy", 40, cmd_easy);
+    m_buttons.push_back(std::move(btn1));
+
+    Button btn2;
+    btn2.set(sf::Vector2f{ 75, y_pos + 120 }, sf::Vector2f{ 250, 100 }, "Medium", 40, cmd_medium);
+    m_buttons.push_back(std::move(btn2));
+
+    Button btn3;
+    btn3.set(sf::Vector2f{ 75, y_pos + 240 }, sf::Vector2f{ 250, 100 }, "Hard", 40, cmd_hard);
+    m_buttons.push_back(std::move(btn3));
+
+    Button btn4;
+    btn4.set(sf::Vector2f{ 75, y_pos + 360 }, sf::Vector2f{ 250, 100 }, "Exit", 40, cmd_exit);
+    m_buttons.push_back(std::move(btn4));
 }
 
 void Menu::process_mouse(sf::Vector2f pos, bool is_pressed) {
-    for (Button& button : m_buttons) {
+    for (auto& button : m_buttons) {
         if (button.is_position_in(pos)) {
             button.select();
             if (is_pressed) {
@@ -93,7 +67,7 @@ void Menu::process_mouse(sf::Vector2f pos, bool is_pressed) {
 }
 
 void Menu::draw_into(sf::RenderWindow& window) const {
-    for (const Button& button : m_buttons) {
+    for (const auto& button : m_buttons) {
         button.draw_into(window);
     }
 }

@@ -16,6 +16,8 @@ add_executable(proga
     source/ui/Button.cpp
     source/ui/Menu.cpp
     source/command/ExitCommand.cpp
+    source/command/ChangeStateCommand.cpp
+    #source/command/GameCommand.cpp
 )
 set_target_properties(proga PROPERTIES CXX_STANDARD 17 CXX_STANDARD_REQUIRED ON CXX_EXTENSIONS ON)
 target_link_libraries(proga PRIVATE SFML::System SFML::Window SFML::Graphics)

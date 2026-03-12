@@ -1,12 +1,8 @@
 #pragma once
-#include "command/ISelectCommand.hpp"
-#include "core/IStateManager.hpp"
+#include "command/ChangeStateCommand.hpp"
 
-class ExitCommand : public ISelectCommand {
+class ExitCommand : public ChangeStateCommand {
 public:
-    explicit ExitCommand(IStateManager& manager);
+    ExitCommand(IStateManager& state_manager);
     void execute() override;
-
-private:
-    IStateManager& m_state_manager;
 };
