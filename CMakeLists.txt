@@ -17,8 +17,14 @@ add_executable(proga
     source/ui/Menu.cpp
     source/command/ExitCommand.cpp
     source/command/ChangeStateCommand.cpp
-    #source/command/GameCommand.cpp
-)
+    source/command/GameCommand.cpp
+    source/entities/IEntity.cpp
+    source/maze/Wall.cpp 
+    source/maze/Room.cpp
+    source/maze/Maze.cpp 
+    source/entities/Food.cpp 
+    source/entities/Enemy.cpp
+    source/entities/GameContext.cpp)
 set_target_properties(proga PROPERTIES CXX_STANDARD 17 CXX_STANDARD_REQUIRED ON CXX_EXTENSIONS ON)
 target_link_libraries(proga PRIVATE SFML::System SFML::Window SFML::Graphics)
 
