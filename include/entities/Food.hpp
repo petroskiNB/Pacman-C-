@@ -1,5 +1,9 @@
 #pragma once
 #include "entities/IStaticEntity.hpp"
+#include <SFML/Graphics.hpp>
+
+class IVisitor;
+class IGameEvent;
 
 class Food : public IStaticEntity {
 public:
@@ -18,6 +22,7 @@ public:
     // IStaticEntity 
     std::unique_ptr<IStaticEntity> clone() const override;
 
+    std::unique_ptr<IGameEvent> accept(IVisitor* ptr_visitor) override;
 private:
     Room* m_ptr_room = nullptr;
     sf::CircleShape m_shape;

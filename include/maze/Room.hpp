@@ -1,9 +1,9 @@
 #pragma once
-#include "ui/IDrawable.hpp"
 #include <SFML/Graphics.hpp>
 #include <array>
 #include <vector>
 #include <memory>
+#include "ui/IDrawable.hpp"
 
 class IRoomSide;
 class IEntity;

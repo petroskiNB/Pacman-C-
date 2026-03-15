@@ -1,5 +1,6 @@
 #pragma once
 #include "entities/IPreparable.hpp"
+#include "maze/Room.hpp"
 
 class IEntity;
 class Room;

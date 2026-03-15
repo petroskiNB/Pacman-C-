@@ -1,5 +1,7 @@
 #include "entities/Food.hpp"
 #include "maze/Room.hpp"
+#include "events/IVisitor.hpp"
+#include "events/IGameEvent.hpp"
 
 void Food::set_location(Room* ptr_room){
 	m_ptr_room = ptr_room;
@@ -33,4 +35,11 @@ void Food::draw_into(sf::RenderWindow& window) const {
 
 std::unique_ptr<IStaticEntity> Food::clone() const {
     return std::make_unique<Food>(*this); 
+}
+
+std::unique_ptr<IGameEvent> Food::accept(IVisitor* ptr_visitor) {
+    if (ptr_visitor) {
+        return ptr_visitor->visit(this);
+    }
+    return nullptr;
 }

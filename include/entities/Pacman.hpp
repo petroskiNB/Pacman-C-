@@ -1,12 +1,16 @@
 #pragma once
 #include "entities/IEntity.hpp"
 #include <SFML/Graphics.hpp>
+#include "events/IVisitor.hpp"
+#include "maze/Room.hpp"
 
-class Pacman : public IEntity {
+class Food;
+class Enemy;
+class IGameEvent;
+
+class Pacman : public IEntity, public IVisitor {
 public:
     Pacman() = default;
-
-    // Конструктор копирования
     Pacman(const Pacman& other) = default;
 
     // IEntity
@@ -18,8 +22,10 @@ public:
 
     // IDrawable
     void draw_into(sf::RenderWindow& window) const override;
-
     void move(Room::Direction direction);
+
+    std::unique_ptr<IGameEvent> visit(Food* ptr_food) override;
+    std::unique_ptr<IGameEvent> visit(Enemy* ptr_enemy) override;
 private:
     Room* m_ptr_room = nullptr;  
     sf::CircleShape m_shape;      

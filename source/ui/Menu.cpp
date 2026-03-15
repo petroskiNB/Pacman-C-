@@ -2,37 +2,64 @@
 #include "core/MyFont.hpp"
 #include "core/IStateManager.hpp"
 #include "command/ExitCommand.hpp"
+#include "command/GameCommand.hpp"
+#include "builder/SimpleBuilder.hpp"
+#include "builder/ComplexBuilder.hpp"
+#include "builder/GameBuilderDirector.hpp"
 #include <memory>
-
-// Простая команда-заглушка для игровых кнопок
-class DummyGameCommand : public ISelectCommand {
-public:
-    DummyGameCommand(IStateManager& /*manager*/, const std::string& /*title*/) {}
-    void execute() override {
-        // Пока ничего не делает
-    }
-};
 
 Menu::Menu(IStateManager& state_manager) {
     float y_pos = 100;
 
-    // Создаем команду для выхода (реальная)
+    // Создаем команду для выхода
     auto exit = std::make_unique<ExitCommand>(state_manager);
     ISelectCommand* cmd_exit = exit.get();
     m_commands.push_back(std::move(exit));
 
-    // Создаем заглушки для игровых кнопок
-    auto easy = std::make_unique<DummyGameCommand>(state_manager, "Easy");
-    auto medium = std::make_unique<DummyGameCommand>(state_manager, "Medium");
-    auto hard = std::make_unique<DummyGameCommand>(state_manager, "Hard");
+    // EASY: SimpleBuilder + 0.0 врагов
+    auto easy_builder = std::make_unique<SimpleBuilder>(800, 600, 50.0f);
+    IGameBuilder* easy_builder_ptr = easy_builder.get();
+    m_builders.push_back(std::move(easy_builder));  // СОХРАНЯЕМ билдер!
 
-    ISelectCommand* cmd_easy = easy.get();
-    ISelectCommand* cmd_medium = medium.get();
-    ISelectCommand* cmd_hard = hard.get();
+    auto easy_director = std::make_unique<GameBuilderDirector>(
+        easy_builder_ptr,  // теперь указатель валиден все время жизни Menu
+        sf::VideoMode({ 1080, 720 }),
+        "Level: Easy",
+        0.0f
+    );
+    auto easy_cmd = std::make_unique<GameCommand>(state_manager, std::move(easy_director));
+    ISelectCommand* cmd_easy = easy_cmd.get();
+    m_commands.push_back(std::move(easy_cmd));
 
-    m_commands.push_back(std::move(easy));
-    m_commands.push_back(std::move(medium));
-    m_commands.push_back(std::move(hard));
+    // MEDIUM: SimpleBuilder + 0.03 врагов
+    auto medium_builder = std::make_unique<SimpleBuilder>(800, 600, 50.0f);
+    IGameBuilder* medium_builder_ptr = medium_builder.get();
+    m_builders.push_back(std::move(medium_builder));  // СОХРАНЯЕМ билдер!
+
+    auto medium_director = std::make_unique<GameBuilderDirector>(
+        medium_builder_ptr,
+        sf::VideoMode({ 1080, 720 }),
+        "Level: Medium",
+        0.03f
+    );
+    auto medium_cmd = std::make_unique<GameCommand>(state_manager, std::move(medium_director));
+    ISelectCommand* cmd_medium = medium_cmd.get();
+    m_commands.push_back(std::move(medium_cmd));
+
+    // HARD: ComplexBuilder + 0.07 врагов
+    auto hard_builder = std::make_unique<ComplexBuilder>(800, 600, 50.0f);
+    IGameBuilder* hard_builder_ptr = hard_builder.get();
+    m_builders.push_back(std::move(hard_builder));  // СОХРАНЯЕМ билдер!
+
+    auto hard_director = std::make_unique<GameBuilderDirector>(
+        hard_builder_ptr,
+        sf::VideoMode({ 1080, 720 }),
+        "Level: Hard",
+        0.07f
+    );
+    auto hard_cmd = std::make_unique<GameCommand>(state_manager, std::move(hard_director));
+    ISelectCommand* cmd_hard = hard_cmd.get();
+    m_commands.push_back(std::move(hard_cmd));
 
     // Создаем кнопки
     Button btn1;

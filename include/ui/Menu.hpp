@@ -3,6 +3,7 @@
 #include <array>
 #include "ui/Button.hpp"
 #include "ui/IDrawable.hpp"
+#include "builder/IGameBuilder.hpp" 
 
 class IStateManager;
 
@@ -14,4 +15,5 @@ public:
 private:
 	std::vector<std::unique_ptr<ISelectCommand>> m_commands;
 	std::vector<Button> m_buttons;
+	std::vector<std::unique_ptr<IGameBuilder>> m_builders;
 };

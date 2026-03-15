@@ -1,6 +1,6 @@
 #pragma once
 #include "command/ChangeStateCommand.hpp"
-
+#include "builder/GameBuilderDirector.hpp"
 
 class GameBuilderDirector;
 

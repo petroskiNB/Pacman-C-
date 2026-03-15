@@ -1,7 +1,9 @@
 #include "entities/Enemy.hpp"
 #include "maze/Room.hpp"
 #include "maze/IRoomSide.hpp"
+#include "events/IVisitor.hpp"
 #include <cstdlib>
+#include "events/IGameEvent.hpp"
 
 void Enemy::set_location(Room* ptr_room) {
     m_ptr_room = ptr_room;
@@ -40,17 +42,28 @@ std::unique_ptr<IDynamicEntity> Enemy::clone() const {
 void Enemy::action() {
     if (!m_ptr_room) return;
 
-    auto milliseconds = static_cast<size_t>(m_stopwatch.getElapsedTime().asMilliseconds());
-
-    if (milliseconds < static_cast<size_t>(rand() % 3000)) {
-        return;
+    // Проверяем, прошло ли достаточно времени для следующего движения
+    if (m_moveClock.getElapsedTime().asMilliseconds() < MOVE_DELAY) {
+        return;  // еще не время двигаться
     }
 
-    Room::Direction direction = static_cast<Room::Direction>(rand() % 4);
+    // Выбираем случайное направление
+    int dir = rand() % 4;
+    Room::Direction direction = static_cast<Room::Direction>(dir);
 
+    // Пытаемся переместиться
     IRoomSide* side = m_ptr_room->get_side(direction);
     if (side) {
-        side->enter(this);  
+        side->enter(this);
     }
-    m_stopwatch.restart();
+
+    // Перезапускаем таймер
+    m_moveClock.restart();
+}
+
+std::unique_ptr<IGameEvent> Enemy::accept(IVisitor* ptr_visitor) {
+    if (ptr_visitor) {
+        return ptr_visitor->visit(this);
+    }
+    return nullptr;
 }

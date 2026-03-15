@@ -1,5 +1,9 @@
 #pragma once
+#include <SFML/Graphics.hpp>
 #include "entities/IDynamicEntity.hpp"
+
+class IVisitor;
+class IGameEvent;
 
 class Enemy : public IDynamicEntity {
 public:
@@ -19,8 +23,10 @@ public:
     std::unique_ptr<IDynamicEntity> clone() const override;
     void action() override;
 
+    std::unique_ptr<IGameEvent> accept(IVisitor* ptr_visitor) override;
 private:
+    static constexpr float MOVE_DELAY = 500.0f;
     Room* m_ptr_room = nullptr;
     sf::CircleShape m_shape;
-    sf::Clock m_stopwatch;
+    sf::Clock m_moveClock;
 };

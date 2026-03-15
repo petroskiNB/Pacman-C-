@@ -22,9 +22,18 @@ add_executable(proga
     source/maze/Wall.cpp 
     source/maze/Room.cpp
     source/maze/Maze.cpp 
+    source/maze/Pass.cpp  
     source/entities/Food.cpp 
     source/entities/Enemy.cpp
-    source/entities/GameContext.cpp)
+    source/entities/GameContext.cpp 
+    source/context/ContextManager.cpp 
+    source/builder/CommonBuilder.cpp
+    source/builder/SimpleBuilder.cpp
+    source/builder/ComplexBuilder.cpp
+    source/builder/GameBuilderDirector.cpp
+    source/events/DeleteStaticEntity.cpp
+    source/events/LostGame.cpp
+    source/entities/Pacman.cpp)
 set_target_properties(proga PROPERTIES CXX_STANDARD 17 CXX_STANDARD_REQUIRED ON CXX_EXTENSIONS ON)
 target_link_libraries(proga PRIVATE SFML::System SFML::Window SFML::Graphics)
 
