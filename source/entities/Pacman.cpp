@@ -6,6 +6,9 @@
 #include <memory>
 #include "entities/Food.hpp"
 #include "entities/Enemy.hpp"
+#include <iostream>
+#include "maze/Pass.hpp"
+#include "maze/Wall.hpp"
 
 void Pacman::set_location(Room* ptr_room) {
     m_ptr_room = ptr_room;
@@ -35,12 +38,17 @@ void Pacman::draw_into(sf::RenderWindow& window) const {
 }
 
 void Pacman::move(Room::Direction direction) {
-    if (!m_ptr_room) return;
+    if (!m_ptr_room) {
+        std::cout << "ERROR: m_ptr_room is null!" << std::endl;
+        return;
+    }
 
     IRoomSide* side = m_ptr_room->get_side(direction);
-    if (side) {
-        side->enter(this);  
+    if (!side) {
+        std::cout << "ERROR: No side in direction " << direction << std::endl;
+        return;
     }
+    side->enter(this);
 }
 
 std::unique_ptr<IGameEvent> Pacman::visit(Food* ptr_food) {

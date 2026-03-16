@@ -24,6 +24,7 @@ public:
     void draw_into(sf::RenderWindow& window) const override;
     void move(Room::Direction direction);
 
+
     std::unique_ptr<IGameEvent> visit(Food* ptr_food) override;
     std::unique_ptr<IGameEvent> visit(Enemy* ptr_enemy) override;
 private:

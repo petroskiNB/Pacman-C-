@@ -9,8 +9,7 @@ class GameState : public IState, public IWindowKeeper {
 public:
     GameState(IStateManager& manager, const sf::VideoMode& mode, const std::string& title);
     void set_maze(std::unique_ptr<Maze>&& maze);
-    void set_context(std::unique_ptr<GameContext>&& context);
-
+    void set_context(std::unique_ptr<GameContext>&& context, std::unique_ptr<Pacman>&& pacman);
     bool do_step() override;
 private:
     void event_handling() override;

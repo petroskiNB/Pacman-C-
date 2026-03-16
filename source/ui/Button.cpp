@@ -10,7 +10,7 @@ void Button::set(
 ) {
     m_rectangle.setPosition(pos);
     m_rectangle.setSize(size);
-    m_rectangle.setFillColor(sf::Color(180, 180, 180));
+    m_rectangle.setFillColor(sf::Color(200, 160, 180));
     m_rectangle.setOutlineColor(sf::Color::Blue);
     m_rectangle.setOutlineThickness(3);
 

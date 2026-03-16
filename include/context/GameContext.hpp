@@ -11,13 +11,13 @@ public:
 
     GameContext() = default;
     GameContext(const GameContext& other);
-
     GameContext& operator=(const GameContext& other);
+    ~GameContext() = default;
 
-    Pacman* get_pacman() const { return m_pacman.get(); }
+    Pacman* get_pacman() const { return m_pacman; }
+    void set_pacman(Pacman* pacman);
+
     State get_state() const { return m_state; }
-
-    void set_pacman(std::unique_ptr<Pacman> pacman);
     void set_state(State state) { m_state = state; }
 
     void add_static_object(std::unique_ptr<IStaticEntity> obj);
@@ -28,16 +28,14 @@ public:
     void remove_dynamic_object(IDynamicEntity* obj);
     const std::vector<IDynamicEntity*>& get_dynamic_objects() const;
 
-    // Очистка
     void clear();
+    void copy_from(const GameContext& other, Pacman* pacman);
 
 private:
-    std::unique_ptr<Pacman> m_pacman;
+    Pacman* m_pacman = nullptr;
     std::vector<std::unique_ptr<IStaticEntity>> m_static_objects;
     std::vector<std::unique_ptr<IDynamicEntity>> m_dynamic_objects;
-
     std::vector<IStaticEntity*> m_static_ptrs;
     std::vector<IDynamicEntity*> m_dynamic_ptrs;
-
     State m_state = INGAME;
 };

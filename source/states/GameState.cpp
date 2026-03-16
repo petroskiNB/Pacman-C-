@@ -19,7 +19,6 @@ GameState::GameState(IStateManager& manager,
 bool GameState::do_step() {
     event_handling();
 
-    // update() только если игра в процессе
     GameContext& context = m_context_manager.get_current_context();
     if (context.get_state() == GameContext::INGAME) {
         update();
@@ -33,9 +32,9 @@ void GameState::set_maze(std::unique_ptr<Maze>&& maze) {
     m_maze = std::move(maze);
 }
 
-void GameState::set_context(std::unique_ptr<GameContext>&& context) {
-    if (context) {
-        m_context_manager.reset(std::move(context));
+void GameState::set_context(std::unique_ptr<GameContext>&& context, std::unique_ptr<Pacman>&& pacman) {
+    if (context && pacman) {
+        m_context_manager.reset(std::move(context), std::move(pacman));
     }
 }
 
@@ -94,10 +93,15 @@ void GameState::process_key_pressed(const sf::Event::KeyPressed& key_event) {
         direction = Room::Direction::RIGHT;
     }
 
-    // Если нажата клавиша управления - сохраняем состояние и двигаем пакмана
     if (direction != Room::Direction::INVALID) {
-        m_context_manager.save_current_context();  // сохраняем ДО движения
+        m_context_manager.save_current_context();
         pacman->move(direction);
+
+        // Принудительно обновим контекст
+        GameContext& new_context = m_context_manager.get_current_context();
+        Pacman* new_pacman = new_context.get_pacman();
+        std::cout << "After move, pacman address in context: " << new_pacman << std::endl;
+        std::cout << "After move, pacman room: " << new_pacman->get_location() << std::endl;
     }
 }
 

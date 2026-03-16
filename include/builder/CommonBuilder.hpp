@@ -13,6 +13,7 @@ protected:
 	std::vector<std::vector<Room*>> m_rooms;
 	GameContext m_context;
 	GameState* m_game_state;
+	std::unique_ptr<Pacman> m_pacman;
 public:
 	CommonBuilder(float width, float height, float room_size);  
 	virtual ~CommonBuilder() = default;

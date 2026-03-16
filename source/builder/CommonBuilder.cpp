@@ -18,7 +18,7 @@ CommonBuilder::CommonBuilder(float width, float height, float room_size)
     std::srand(static_cast<unsigned>(std::time(nullptr)));
 }
 
-void CommonBuilder::create_context(float dynamic_objects_ratio){
+void CommonBuilder::create_context(float dynamic_objects_ratio) {
     std::vector<Room*> free_rooms;
     for (auto& row : m_rooms) {
         for (auto* room : row) {
@@ -27,19 +27,19 @@ void CommonBuilder::create_context(float dynamic_objects_ratio){
             }
         }
     }
+
     if (free_rooms.empty()) return;
 
-    // 1. Размещаем Пакмана в случайную комнату
+    // Размещаем Пакмана
     int pacman_index = rand() % free_rooms.size();
     Room* pacman_room = free_rooms[pacman_index];
 
-    auto pacman = std::make_unique<Pacman>();
-    pacman->set_location(pacman_room);
-    m_context.set_pacman(std::move(pacman));
+    m_pacman = std::make_unique<Pacman>();  // СОХРАНЯЕМ В БИЛДЕРЕ!
+    m_pacman->set_location(pacman_room);
 
     free_rooms.erase(free_rooms.begin() + pacman_index);
 
-    //2. размещаем врагов
+    // Размещаем врагов
     int total_rooms = free_rooms.size();
     int enemy_count = static_cast<int>(total_rooms * dynamic_objects_ratio);
 
@@ -54,7 +54,7 @@ void CommonBuilder::create_context(float dynamic_objects_ratio){
         free_rooms.erase(free_rooms.begin() + enemy_index);
     }
 
-    //3. заполняем едой 
+    // Все оставшиеся комнаты заполняем едой
     for (Room* room : free_rooms) {
         auto food = std::make_unique<Food>();
         food->set_location(room);
@@ -80,8 +80,10 @@ void CommonBuilder::set_all_to_state() {
 
     auto maze = std::make_unique<Maze>(std::move(room_ptrs));
     m_game_state->set_maze(std::move(maze));
+
+    // ПЕРЕДАЕМ И КОНТЕКСТ, И ПАКМАНА
     auto context = std::make_unique<GameContext>(m_context);
-    m_game_state->set_context(std::move(context));
+    m_game_state->set_context(std::move(context), std::move(m_pacman));
 }
 
 GameState* CommonBuilder::get_game() {

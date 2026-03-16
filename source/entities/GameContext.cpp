@@ -2,13 +2,9 @@
 #include <algorithm>
 
 GameContext::GameContext(const GameContext& other)
-    : m_state(other.m_state)
+    : m_pacman(other.m_pacman)
+    , m_state(other.m_state)
 {
-    // Копируем пакмана (если есть)
-    // У Pacman пока нет clone(), но если добавим:
-    // if (other.m_pacman) {
-    //     m_pacman = std::make_unique<Pacman>(*other.m_pacman);
-    // }
     for (const auto& obj : other.m_static_objects) {
         if (obj) {
             auto cloned = obj->clone();
@@ -18,10 +14,9 @@ GameContext::GameContext(const GameContext& other)
         }
     }
 
-    // Копируем динамические объекты через clone()
     for (const auto& obj : other.m_dynamic_objects) {
         if (obj) {
-            auto cloned = obj->clone(); 
+            auto cloned = obj->clone();
             IDynamicEntity* ptr = cloned.get();
             m_dynamic_objects.push_back(std::move(cloned));
             m_dynamic_ptrs.push_back(ptr);
@@ -31,14 +26,10 @@ GameContext::GameContext(const GameContext& other)
 
 GameContext& GameContext::operator=(const GameContext& other) {
     if (this != &other) {
-        clear(); 
+        clear();
 
+        m_pacman = other.m_pacman;
         m_state = other.m_state;
-
-        // Копируем пакмана
-        // if (other.m_pacman) {
-        //     m_pacman = std::make_unique<Pacman>(*other.m_pacman);
-        // }
 
         for (const auto& obj : other.m_static_objects) {
             if (obj) {
@@ -61,8 +52,8 @@ GameContext& GameContext::operator=(const GameContext& other) {
     return *this;
 }
 
-void GameContext::set_pacman(std::unique_ptr<Pacman> pacman) {
-    m_pacman = std::move(pacman);
+void GameContext::set_pacman(Pacman* pacman) {
+    m_pacman = pacman;
 }
 
 void GameContext::add_static_object(std::unique_ptr<IStaticEntity> obj) {
@@ -114,10 +105,37 @@ const std::vector<IDynamicEntity*>& GameContext::get_dynamic_objects() const {
 }
 
 void GameContext::clear() {
-    m_pacman.reset();
+    m_pacman = nullptr;
     m_static_objects.clear();
     m_dynamic_objects.clear();
     m_static_ptrs.clear();
     m_dynamic_ptrs.clear();
     m_state = INGAME;
+}
+
+void GameContext::copy_from(const GameContext& other, Pacman* pacman) {
+    m_state = other.m_state;
+    m_pacman = pacman;
+
+    m_static_objects.clear();
+    m_static_ptrs.clear();
+    for (const auto& obj : other.m_static_objects) {
+        if (obj) {
+            auto cloned = obj->clone();
+            IStaticEntity* ptr = cloned.get();
+            m_static_objects.push_back(std::move(cloned));
+            m_static_ptrs.push_back(ptr);
+        }
+    }
+
+    m_dynamic_objects.clear();
+    m_dynamic_ptrs.clear();
+    for (const auto& obj : other.m_dynamic_objects) {
+        if (obj) {
+            auto cloned = obj->clone();
+            IDynamicEntity* ptr = cloned.get();
+            m_dynamic_objects.push_back(std::move(cloned));
+            m_dynamic_ptrs.push_back(ptr);
+        }
+    }
 }
