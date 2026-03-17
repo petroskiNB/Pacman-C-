@@ -18,7 +18,7 @@ GameState::GameState(IStateManager& manager,
 
 bool GameState::do_step() {
     event_handling();
-    update();  // всегда вызываем update, даже если игра закончена
+    update();  
     render();
     return m_window.isOpen();
 }

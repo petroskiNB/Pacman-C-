@@ -8,7 +8,6 @@ Wall::Wall(Room& room)
 }
 
 void Wall::enter(IEntity* /*entity*/) {
-    // Стена - ничего не делаем, сущность остается на месте
 }
 
 Room::Direction Wall::get_direction() const {

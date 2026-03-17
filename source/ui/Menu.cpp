@@ -13,8 +13,8 @@ Menu::Menu(IStateManager& state_manager) {
     sf::VideoMode gameMode({ 1080, 720 });
 
     // Размеры лабиринта
-    float labyrinthWidth = 800.0f;
-    float labyrinthHeight = 600.0f;
+    float labyrinthWidth = 850.0f;
+    float labyrinthHeight = 650.0f;
     float roomSize = 50.0f;
     float offsetX = (static_cast<float>(gameMode.size.x) - labyrinthWidth) / 2.0f;
     float offsetY = (static_cast<float>(gameMode.size.y) - labyrinthHeight) / 2.0f;

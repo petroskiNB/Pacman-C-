@@ -17,11 +17,8 @@ void ComplexBuilder::create_rooms() {
     for (int i = 0; i < rows; ++i) {
         m_rooms[i].resize(cols);
         for (int j = 0; j < cols; ++j) {
-            // Создаем решетчатый лабиринт с дырками
             bool create_room = true;
-
-            // Создаем дырки в шахматном порядке
-            if ((i + j) % 3 == 0) {  // каждую третью комнату пропускаем
+            if ((i % 2 == 1) && (j % 2 == 1)) { 
                 create_room = false;
             }
 
@@ -51,8 +48,7 @@ void ComplexBuilder::set_room_sides() {
     for (int i = 0; i < rows; ++i) {
         for (int j = 0; j < cols; ++j) {
             Room* current = m_rooms[i][j];
-            if (!current) continue;  // пропускаем дырки
-
+            if (!current) continue;  
             // Для каждой стороны проверяем наличие соседа
             // Верх
             if (i > 0 && m_rooms[i - 1][j]) {
@@ -64,7 +60,6 @@ void ComplexBuilder::set_room_sides() {
                 wall->set_direction(Room::Direction::UP);
                 current->set_side(Room::Direction::UP, wall);
             }
-
             // Низ
             if (i < rows - 1 && m_rooms[i + 1][j]) {
                 auto* pass = new Pass(*current, *m_rooms[i + 1][j]);
@@ -75,7 +70,6 @@ void ComplexBuilder::set_room_sides() {
                 wall->set_direction(Room::Direction::DOWN);
                 current->set_side(Room::Direction::DOWN, wall);
             }
-
             // Лево
             if (j > 0 && m_rooms[i][j - 1]) {
                 auto* pass = new Pass(*current, *m_rooms[i][j - 1]);
@@ -86,7 +80,6 @@ void ComplexBuilder::set_room_sides() {
                 wall->set_direction(Room::Direction::LEFT);
                 current->set_side(Room::Direction::LEFT, wall);
             }
-
             // Право
             if (j < cols - 1 && m_rooms[i][j + 1]) {
                 auto* pass = new Pass(*current, *m_rooms[i][j + 1]);
