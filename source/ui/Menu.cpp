@@ -10,6 +10,14 @@
 
 Menu::Menu(IStateManager& state_manager) {
     float y_pos = 100;
+    sf::VideoMode gameMode({ 1080, 720 });
+
+    // Размеры лабиринта
+    float labyrinthWidth = 800.0f;
+    float labyrinthHeight = 600.0f;
+    float roomSize = 50.0f;
+    float offsetX = (static_cast<float>(gameMode.size.x) - labyrinthWidth) / 2.0f;
+    float offsetY = (static_cast<float>(gameMode.size.y) - labyrinthHeight) / 2.0f;
 
     // Создаем команду для выхода
     auto exit = std::make_unique<ExitCommand>(state_manager);
@@ -17,7 +25,11 @@ Menu::Menu(IStateManager& state_manager) {
     m_commands.push_back(std::move(exit));
 
     // EASY: SimpleBuilder + 0.0 врагов
-    auto easy_builder = std::make_unique<SimpleBuilder>(800, 600, 50.0f);
+    auto easy_builder = std::make_unique<SimpleBuilder>(labyrinthWidth,
+        labyrinthHeight,
+        roomSize,
+        offsetX,  // ПЕРЕДАЕМ СМЕЩЕНИЕ
+        offsetY);
     IGameBuilder* easy_builder_ptr = easy_builder.get();
     m_builders.push_back(std::move(easy_builder));  // СОХРАНЯЕМ билдер!
 
@@ -32,7 +44,11 @@ Menu::Menu(IStateManager& state_manager) {
     m_commands.push_back(std::move(easy_cmd));
 
     // MEDIUM: SimpleBuilder + 0.03 врагов
-    auto medium_builder = std::make_unique<SimpleBuilder>(800, 600, 50.0f);
+    auto medium_builder = std::make_unique<SimpleBuilder>(labyrinthWidth,
+        labyrinthHeight,
+        roomSize,
+        offsetX,  // ПЕРЕДАЕМ СМЕЩЕНИЕ
+        offsetY);
     IGameBuilder* medium_builder_ptr = medium_builder.get();
     m_builders.push_back(std::move(medium_builder));  // СОХРАНЯЕМ билдер!
 
@@ -47,7 +63,11 @@ Menu::Menu(IStateManager& state_manager) {
     m_commands.push_back(std::move(medium_cmd));
 
     // HARD: ComplexBuilder + 0.07 врагов
-    auto hard_builder = std::make_unique<ComplexBuilder>(800, 600, 50.0f);
+    auto hard_builder = std::make_unique<ComplexBuilder>(labyrinthWidth,
+        labyrinthHeight,
+        roomSize,
+        offsetX,  // ПЕРЕДАЕМ СМЕЩЕНИЕ
+        offsetY);
     IGameBuilder* hard_builder_ptr = hard_builder.get();
     m_builders.push_back(std::move(hard_builder));  // СОХРАНЯЕМ билдер!
 

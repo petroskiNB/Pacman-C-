@@ -4,8 +4,8 @@
 #include "maze/Pass.hpp"
 #include <cmath>
 
-ComplexBuilder::ComplexBuilder(float width, float height, float room_size)
-    : CommonBuilder(width, height, room_size)
+ComplexBuilder::ComplexBuilder(float width, float height, float room_size, float offsetX, float offsetY)
+    : CommonBuilder(width, height, room_size, offsetX, offsetY)
 {
 }
 
@@ -32,8 +32,8 @@ void ComplexBuilder::create_rooms() {
             if (create_room) {
                 auto* room = new Room(m_room_size);
                 room->set_position(sf::Vector2f{
-                    j * m_room_size,
-                    i * m_room_size
+                    m_offsetX + j * m_room_size,
+                    m_offsetY + i * m_room_size
                     });
                 m_rooms[i][j] = room;
             }

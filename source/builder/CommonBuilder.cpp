@@ -9,11 +9,13 @@
 #include <ctime>
 #include <algorithm>
 
-CommonBuilder::CommonBuilder(float width, float height, float room_size)
+CommonBuilder::CommonBuilder(float width, float height, float room_size, float offsetX, float offsetY)
     : m_width(width)
     , m_height(height)
     , m_room_size(room_size)
     , m_game_state(nullptr)
+    , m_offsetX(offsetX)    // ДОБАВИТЬ
+    , m_offsetY(offsetY)    // ДОБАВИТЬ
 {
     std::srand(static_cast<unsigned>(std::time(nullptr)));
 }

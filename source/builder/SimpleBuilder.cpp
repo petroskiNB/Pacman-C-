@@ -3,8 +3,8 @@
 #include "maze/Wall.hpp"
 #include "maze/Pass.hpp"
 
-SimpleBuilder::SimpleBuilder(float width, float height, float room_size)
-    : CommonBuilder(width, height, room_size)
+SimpleBuilder::SimpleBuilder(float width, float height, float room_size, float offsetX, float offsetY)
+    : CommonBuilder(width, height, room_size, offsetX, offsetY)
 {
 }
 
@@ -17,7 +17,8 @@ void SimpleBuilder::create_rooms(){
         m_rooms[i].resize(cols);
         for (int j = 0; j < cols; j++) {
             auto* room = new Room(m_room_size);
-            room->set_position(sf::Vector2f({ j * m_room_size, i * m_room_size }));
+            room->set_position(sf::Vector2f({ m_offsetX + j * m_room_size,
+                m_offsetY + i * m_room_size }));
             m_rooms[i][j] = room;
         }
     }
