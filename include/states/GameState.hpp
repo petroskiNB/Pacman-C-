@@ -12,8 +12,8 @@ public:
     void set_context(std::unique_ptr<GameContext>&& context, std::unique_ptr<Pacman>&& pacman);
     bool do_step() override;
 private:
-    sf::Clock m_moveClock;
-    const float MOVE_DELAY = 0.15f;
+
+    sf::Clock m_endGameClock;
 
     void event_handling() override;
     void update() override;

@@ -18,12 +18,7 @@ GameState::GameState(IStateManager& manager,
 
 bool GameState::do_step() {
     event_handling();
-
-    GameContext& context = m_context_manager.get_current_context();
-    if (context.get_state() == GameContext::INGAME) {
-        update();
-    }
-
+    update();  // всегда вызываем update, даже если игра закончена
     render();
     return m_window.isOpen();
 }
@@ -59,7 +54,7 @@ void GameState::event_handling() {
 void GameState::process_key_pressed(const sf::Event::KeyPressed& key_event) {
     GameContext& context = m_context_manager.get_current_context();
 
-    // Ctrl+Z - отмена действия (работает всегда)
+    // Ctrl+Z - отмена действия
     if (key_event.code == sf::Keyboard::Key::Z && key_event.control) {
         m_context_manager.restore_previous_context();
         return;
@@ -73,7 +68,6 @@ void GameState::process_key_pressed(const sf::Event::KeyPressed& key_event) {
     Pacman* pacman = context.get_pacman();
     if (!pacman) return;
 
-    // Определяем направление по нажатой клавише
     Room::Direction direction = Room::Direction::INVALID;
 
     if (key_event.code == sf::Keyboard::Key::W ||
@@ -96,18 +90,27 @@ void GameState::process_key_pressed(const sf::Event::KeyPressed& key_event) {
     if (direction != Room::Direction::INVALID) {
         m_context_manager.save_current_context();
         pacman->move(direction);
-
-        // Принудительно обновим контекст
-        GameContext& new_context = m_context_manager.get_current_context();
-        Pacman* new_pacman = new_context.get_pacman();
     }
 }
 
 void GameState::update() {
     try {
         GameContext& context = m_context_manager.get_current_context();
+        if (context.get_state() != GameContext::INGAME) {
+            if (m_endGameClock.getElapsedTime().asSeconds() > 3.0f) {
+                m_state_manager.set_next_state(
+                    std::make_unique<SelectState>(
+                        m_state_manager,
+                        sf::VideoMode({ 400, 600 }),
+                        "Select Level"
+                    )
+                );
 
-        // Действия динамических сущностей (враги)
+            }
+            return; 
+        }
+
+        // Обновляем врагов
         for (auto* entity : context.get_dynamic_objects()) {
             if (entity) {
                 entity->action();
@@ -131,6 +134,8 @@ void GameState::process_entities_interactions() {
         return;
     }
 
+    // Сохраняем текущее состояние для проверки изменений
+    GameContext::State oldState = context.get_state();
     // Собираем все события
     std::vector<std::unique_ptr<IGameEvent>> events;
 
@@ -155,20 +160,22 @@ void GameState::process_entities_interactions() {
     }
 
     // Обрабатываем все события
-    bool game_ended = false;
     for (const auto& event : events) {
         if (event) {
             event->handle(context);
-            // Проверяем, не закончилась ли игра
-            if (context.get_state() != GameContext::INGAME) {
-                game_ended = true;
-            }
         }
     }
 
-    // Если игра не закончилась, проверяем победу (вся еда съедена)
-    if (!game_ended && context.get_static_objects().empty()) {
+    // Проверяем победу (вся еда съедена)
+    if (context.get_static_objects().empty() &&
+        context.get_state() == GameContext::INGAME) {
         context.set_state(GameContext::WIN);
+        m_endGameClock.restart(); 
+    }
+
+    // Если состояние изменилось на LOST
+    if (oldState == GameContext::INGAME && context.get_state() == GameContext::LOST) {
+        m_endGameClock.restart();
     }
 }
 
@@ -178,49 +185,39 @@ void GameState::render() {
     try {
         GameContext& context = m_context_manager.get_current_context();
 
-        // Выбираем цвет фона в зависимости от состояния игры
         sf::Color bgColor;
         switch (context.get_state()) {
         case GameContext::INGAME:
-            bgColor = sf::Color(128,128,128);  // нейтральный
+            bgColor = sf::Color(128, 128, 128);
             break;
         case GameContext::WIN:
-            bgColor = sf::Color(0, 255, 0);      // зеленый
+            bgColor = sf::Color(0, 255, 0);
             break;
         case GameContext::LOST:
-            bgColor = sf::Color(255, 0, 0);      // красный
+            bgColor = sf::Color(255, 0, 0);
             break;
         }
 
         m_window.clear(bgColor);
 
-        // Отрисовываем лабиринт
         if (m_maze) {
             m_maze->draw_into(m_window);
         }
 
-        // Отрисовываем Пакмана
         Pacman* pacman = context.get_pacman();
         if (pacman) {
             pacman->draw_into(m_window);
         }
 
-        // Отрисовываем статические объекты (еда)
         for (auto* entity : context.get_static_objects()) {
-            if (entity) {
-                entity->draw_into(m_window);
-            }
+            if (entity) entity->draw_into(m_window);
         }
 
-        // Отрисовываем динамические объекты (враги)
         for (auto* entity : context.get_dynamic_objects()) {
-            if (entity) {
-                entity->draw_into(m_window);
-            }
+            if (entity) entity->draw_into(m_window);
         }
 
         m_window.display();
-
     }
     catch (const std::exception& e) {
         std::cerr << "Error in render: " << e.what() << std::endl;
