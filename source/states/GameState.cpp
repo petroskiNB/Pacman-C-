@@ -100,8 +100,6 @@ void GameState::process_key_pressed(const sf::Event::KeyPressed& key_event) {
         // Принудительно обновим контекст
         GameContext& new_context = m_context_manager.get_current_context();
         Pacman* new_pacman = new_context.get_pacman();
-        std::cout << "After move, pacman address in context: " << new_pacman << std::endl;
-        std::cout << "After move, pacman room: " << new_pacman->get_location() << std::endl;
     }
 }
 
@@ -181,10 +179,10 @@ void GameState::render() {
         GameContext& context = m_context_manager.get_current_context();
 
         // Выбираем цвет фона в зависимости от состояния игры
-        sf::Color bgColor = sf::Color::Black;;
+        sf::Color bgColor;
         switch (context.get_state()) {
         case GameContext::INGAME:
-            bgColor = sf::Color(230, 230, 230);  // нейтральный
+            bgColor = sf::Color(128,128,128);  // нейтральный
             break;
         case GameContext::WIN:
             bgColor = sf::Color(0, 255, 0);      // зеленый

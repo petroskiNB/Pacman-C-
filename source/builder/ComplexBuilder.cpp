@@ -43,7 +43,6 @@ void ComplexBuilder::create_rooms() {
         }
     }
 }
-
 void ComplexBuilder::set_room_sides() {
     int rows = m_rooms.size();
     if (rows == 0) return;

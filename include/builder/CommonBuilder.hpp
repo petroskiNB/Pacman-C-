@@ -15,7 +15,7 @@ protected:
 	GameState* m_game_state;
 	std::unique_ptr<Pacman> m_pacman;
 public:
-	CommonBuilder(float width, float height, float room_size);  
+	CommonBuilder(float width, float height, float room_size);
 	virtual ~CommonBuilder() = default;
 
 	void create_context(float dynamic_objects_ratio) override;

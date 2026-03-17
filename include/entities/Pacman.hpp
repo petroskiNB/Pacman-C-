@@ -28,6 +28,8 @@ public:
     std::unique_ptr<IGameEvent> visit(Food* ptr_food) override;
     std::unique_ptr<IGameEvent> visit(Enemy* ptr_enemy) override;
 private:
+    static constexpr float MOVE_DELAY = 0.15f;
+    sf::Clock m_moveClock;
     Room* m_ptr_room = nullptr;  
     sf::CircleShape m_shape;      
 };

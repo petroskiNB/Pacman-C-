@@ -9,8 +9,8 @@ Room::Room(float size)
     , m_sides{ nullptr, nullptr, nullptr, nullptr }
 {
     m_rectangle.setSize(sf::Vector2f{ size, size });
-    m_rectangle.setFillColor(sf::Color::White);
-    m_rectangle.setOutlineColor(sf::Color::Black);
+    m_rectangle.setFillColor(sf::Color::Black);
+    m_rectangle.setOutlineColor(sf::Color::Blue);
     m_rectangle.setOutlineThickness(1);
 }
 
