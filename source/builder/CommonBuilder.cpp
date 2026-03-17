@@ -14,8 +14,8 @@ CommonBuilder::CommonBuilder(float width, float height, float room_size, float o
     , m_height(height)
     , m_room_size(room_size)
     , m_game_state(nullptr)
-    , m_offsetX(offsetX)    // ДОБАВИТЬ
-    , m_offsetY(offsetY)    // ДОБАВИТЬ
+    , m_offsetX(offsetX)    
+    , m_offsetY(offsetY)    
 {
     std::srand(static_cast<unsigned>(std::time(nullptr)));
 }
@@ -36,7 +36,7 @@ void CommonBuilder::create_context(float dynamic_objects_ratio) {
     int pacman_index = rand() % free_rooms.size();
     Room* pacman_room = free_rooms[pacman_index];
 
-    m_pacman = std::make_unique<Pacman>();  // СОХРАНЯЕМ В БИЛДЕРЕ!
+    m_pacman = std::make_unique<Pacman>();  
     m_pacman->set_location(pacman_room);
 
     free_rooms.erase(free_rooms.begin() + pacman_index);
@@ -83,7 +83,6 @@ void CommonBuilder::set_all_to_state() {
     auto maze = std::make_unique<Maze>(std::move(room_ptrs));
     m_game_state->set_maze(std::move(maze));
 
-    // ПЕРЕДАЕМ И КОНТЕКСТ, И ПАКМАНА
     auto context = std::make_unique<GameContext>(m_context);
     m_game_state->set_context(std::move(context), std::move(m_pacman));
 }

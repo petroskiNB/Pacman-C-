@@ -35,7 +35,7 @@ void ComplexBuilder::create_rooms() {
                 m_rooms[i][j] = room;
             }
             else {
-                m_rooms[i][j] = nullptr;  // дырка
+                m_rooms[i][j] = nullptr;  
             }
         }
     }

@@ -44,7 +44,7 @@ void Enemy::action() {
 
     // Проверяем, прошло ли достаточно времени для следующего движения
     if (m_moveClock.getElapsedTime().asMilliseconds() < MOVE_DELAY) {
-        return;  // еще не время двигаться
+        return; 
     }
 
     // Выбираем случайное направление

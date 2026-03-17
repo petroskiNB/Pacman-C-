@@ -28,13 +28,13 @@ Menu::Menu(IStateManager& state_manager) {
     auto easy_builder = std::make_unique<SimpleBuilder>(labyrinthWidth,
         labyrinthHeight,
         roomSize,
-        offsetX,  // ПЕРЕДАЕМ СМЕЩЕНИЕ
+        offsetX, 
         offsetY);
     IGameBuilder* easy_builder_ptr = easy_builder.get();
-    m_builders.push_back(std::move(easy_builder));  // СОХРАНЯЕМ билдер!
+    m_builders.push_back(std::move(easy_builder));  
 
     auto easy_director = std::make_unique<GameBuilderDirector>(
-        easy_builder_ptr,  // теперь указатель валиден все время жизни Menu
+        easy_builder_ptr, 
         sf::VideoMode({ 1080, 720 }),
         "Level: Easy",
         0.0f
@@ -47,10 +47,10 @@ Menu::Menu(IStateManager& state_manager) {
     auto medium_builder = std::make_unique<SimpleBuilder>(labyrinthWidth,
         labyrinthHeight,
         roomSize,
-        offsetX,  // ПЕРЕДАЕМ СМЕЩЕНИЕ
+        offsetX,  
         offsetY);
     IGameBuilder* medium_builder_ptr = medium_builder.get();
-    m_builders.push_back(std::move(medium_builder));  // СОХРАНЯЕМ билдер!
+    m_builders.push_back(std::move(medium_builder)); 
 
     auto medium_director = std::make_unique<GameBuilderDirector>(
         medium_builder_ptr,
@@ -66,10 +66,10 @@ Menu::Menu(IStateManager& state_manager) {
     auto hard_builder = std::make_unique<ComplexBuilder>(labyrinthWidth,
         labyrinthHeight,
         roomSize,
-        offsetX,  // ПЕРЕДАЕМ СМЕЩЕНИЕ
+        offsetX,  
         offsetY);
     IGameBuilder* hard_builder_ptr = hard_builder.get();
-    m_builders.push_back(std::move(hard_builder));  // СОХРАНЯЕМ билдер!
+    m_builders.push_back(std::move(hard_builder));  
 
     auto hard_director = std::make_unique<GameBuilderDirector>(
         hard_builder_ptr,

@@ -10,12 +10,11 @@ Room::Room(float size)
 {
     m_rectangle.setSize(sf::Vector2f{ size, size });
     m_rectangle.setFillColor(sf::Color::Black);
-    m_rectangle.setOutlineColor(sf::Color::Blue);
+    m_rectangle.setOutlineColor(sf::Color::Black);
     m_rectangle.setOutlineThickness(1);
 }
 
 Room::~Room() {
-    // Room не удаляет стороны и сущности (агрегация)
 }
 
 void Room::set_position(sf::Vector2f pos) {
